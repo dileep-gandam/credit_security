@@ -1,0 +1,17 @@
+[
+    {
+        "token": "09c872b79435fc48",
+        "masked_pan": "************1111",
+        "encrypted_pan": "gAAAAABqOT2ZXvoCRj6VJ3XoQDJJrg5jkDtKHhdpkaTU3FnTAFpjS8Z9Kxnx_Wm38GBrnjMP-uhFQSBCI0yi5SMo8ylk73K_JCNv7Sk3F5Ter7A7aJzrnhU="
+    },
+    {
+        "token": "848a931a18fc15fc",
+        "masked_pan": "************1111",
+        "encrypted_pan": "gAAAAABqOm_Qu9_fLNdu2tWu5VO_z9j3hfGkqHdbKSf9pYyB8pxRua10hAPUopc2UV3KYXLytuf8JmhqWS41zZ_7uK9xFlh5purblvXI8lJn0g84MfJr-s0="
+    },
+    {
+        "token": "e1936a59032938fc",
+        "masked_credit": "************1111",
+        "encrypted_credit": "gAAAAABqOnCY3f9hmsI3L4t9BLlUJ6W8SR9TX2OUCPrIODTahtaAHrROqXA3tiI72dW1CrAfAvmEGCFRSgPNFpkWY25Witn9AcmLEqAlV6wFbJ1PVNUQ_W8="
+    }
+]
